@@ -1,0 +1,1 @@
+This is a project detailing fires and floods on the West Coast (California, Oregon, and Washington) from 1953 to 2025. To run the code notebook, simply run column by column until you get to the duration analysis cell (this should be the last cell that is run).
